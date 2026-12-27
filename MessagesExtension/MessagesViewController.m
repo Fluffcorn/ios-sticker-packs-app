@@ -133,11 +133,11 @@
                                               style:UIAlertActionStyleDefault
                                               handler:^(UIAlertAction * action)
                                               {
-            IMP imp = [responder methodForSelector:openSel];
-            BOOL (*func)(id, SEL, NSURL *) = (void *)imp;
-            BOOL openResult = func(responder, openSel, reviewStoreURL);
-            
-            if (!openResult) {
+            //openURL: always returns NO when built with the iOS 18 SDK or later. Use the replacement method.
+            [(UIApplication *)responder openURL:reviewStoreURL options:@{} completionHandler:^(BOOL success) {
+              if (success)
+                return;
+              
               UIAlertController *errorAlert = [UIAlertController
                                                alertControllerWithTitle:@"Unable to launch App Store."
                                                message:@"Please find Fluffcorn on the App Store! Thank you!"
@@ -146,9 +146,9 @@
                                               actionWithTitle:NSLocalizedString(@"alert.action.dismiss", nil)
                                               style:UIAlertActionStyleCancel
                                               handler:nil];
-              [infoAlert addAction:dismissAction];
+              [errorAlert addAction:dismissAction];
               [self presentViewController:errorAlert animated:YES completion:nil];
-            }
+            }];
           }];
           
           [infoAlert addAction:reviewStoreAction];
@@ -273,53 +273,18 @@
   [UIPasteboard.generalPasteboard setURL:waStickerLaunchURL];
   
   [waStickerPack sendToWhatsAppWithCompletionHandler:^(BOOL success, NSData *dataToSend) {
-    BOOL openResult;
-    NSString *exceptionReason;
-    @try {
-      //Open URL method of WAStickers code has been commented out.
-      //If the WAStickers code was unable to create the sticker pack data successfully, continue to @finally block of code.
-      if (!success) {
-        generateStickerPackError = [NSError errorWithDomain:@"WAStickerError"
-                                                       code:-1
-                                                   userInfo:@{
-                                                     NSLocalizedDescriptionKey: @"WASticker framework error."
-                                                   }] ;
-        return;
-      }
-      
-      
-      UIResponder *responder = self;
-      SEL openSel = @selector(openURL:);
-      //NSDictionary *openURLOptions = @{};
-      //void (^completion)(BOOL success) = ^void(BOOL success) {};
-      while (responder) {
-        if ([responder respondsToSelector:openSel]) {
-          //https://stackoverflow.com/questions/7017281/performselector-may-cause-a-leak-because-its-selector-is-unknown
-          IMP imp = [responder methodForSelector:openSel];
-          BOOL (*func)(id, SEL, NSURL *) = (void *)imp;
-          openResult = func(responder, openSel, waStickerLaunchURL);
-          break;
-        } else {
-          responder = [responder nextResponder];
-        }
-      }
-    }
-    @catch (NSException *exception) {
-      NSLog(@"%@", exception.reason);
-      exceptionReason = exceptionReason;
-    }
-    @finally {
-      if (openResult)
-        return;
-      [UIPasteboard.generalPasteboard setItems:@[
-        @{@"net.whatsapp.third-party.sticker-pack": dataToSend, @"public.url": waStickerLaunchURL}]];
+    void (^showWAAlert)(void) = ^{
+      //dataToSend is nil if the WAStickers code was unable to create the sticker pack data
+      if (dataToSend)
+        [UIPasteboard.generalPasteboard setItems:@[
+          @{@"net.whatsapp.third-party.sticker-pack": dataToSend, @"public.url": waStickerLaunchURL}]];
       
       NSString *waInstructions = [NSString stringWithFormat:@"We did not detect WhatsApp on your device.\nInstall WhatsApp and come back!\nIf you do have it, paste the exact URL\n\n%@\n\nin Safari to launch WhatsApp and finish sticker pack installation.\nWe've copied the URL to your device clipboard for you.", waStickerLaunchURL.absoluteString];
       NSString *generateStickerPackErrorInstructions = [NSString stringWithFormat:@"Unable to generate WhatsApp Sticker Pack\n%@\nPlease let us know at support@ansonliu.com", generateStickerPackError.localizedDescription];
       
       UIAlertController *waAlert = [UIAlertController
                                     alertControllerWithTitle:[NSString stringWithFormat:@"%@ WhatsApp Stickers", [[NSBundle mainBundle] objectForInfoDictionaryKey:@"CFBundleDisplayName"]]
-                                    message:generateStickerPackError ? generateStickerPackErrorInstructions : [NSString stringWithFormat:@"%@%@", waInstructions, exceptionReason ? [NSString stringWithFormat:@"\n\n%@", exceptionReason] : [NSString new]]
+                                    message:generateStickerPackError ? generateStickerPackErrorInstructions : waInstructions
                                     preferredStyle:UIAlertControllerStyleAlert];
       
       UIAlertAction *dismissAction = [UIAlertAction
@@ -328,7 +293,34 @@
                                       handler:nil];
       [waAlert addAction:dismissAction];
       [self presentViewController:waAlert animated:YES completion:nil];
+    };
+    
+    //Open URL method of WAStickers code has been commented out.
+    //If the WAStickers code was unable to create the sticker pack data successfully, show the error.
+    if (!success) {
+      generateStickerPackError = [NSError errorWithDomain:@"WAStickerError"
+                                                     code:-1
+                                                 userInfo:@{
+                                                   NSLocalizedDescriptionKey: @"WASticker framework error."
+                                                 }];
+      showWAAlert();
+      return;
     }
+    
+    UIResponder *responder = self;
+    while (responder && ![responder isKindOfClass:[UIApplication class]])
+      responder = [responder nextResponder];
+    
+    if (!responder) {
+      showWAAlert();
+      return;
+    }
+    
+    //openURL: always returns NO when built with the iOS 18 SDK or later. Use the replacement method.
+    [(UIApplication *)responder openURL:waStickerLaunchURL options:@{} completionHandler:^(BOOL opened) {
+      if (!opened)
+        showWAAlert();
+    }];
   }];
 }
 
