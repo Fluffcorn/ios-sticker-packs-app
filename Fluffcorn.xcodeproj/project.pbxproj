@@ -246,6 +246,7 @@
 		DDC37FB6EDBB5F1796BF48D6 /* FirebaseRemoteConfigInterop.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 0638E77C586C5A3B92BA077F /* FirebaseRemoteConfigInterop.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		E29826638BD5516EB38ECE3A /* FirebaseAnalytics.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 287A2F7C28937A4900199E2C /* FirebaseAnalytics.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		E79C21F2A6FE53DEBBA5EED1 /* FirebaseCore.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 287A2F7728937A4800199E2C /* FirebaseCore.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		FA610024294F5E2085AC60FD /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = BFB09ABE8C4657DEB8EF3D34 /* PrivacyInfo.xcprivacy */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -477,6 +478,7 @@
 		AEB9ADDF1E4AEA310094EC46 /* vd_3.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = vd_3.png; sourceTree = "<group>"; };
 		AEDC17171E6EC41E0058C844 /* sp_2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = sp_2.png; sourceTree = "<group>"; };
 		AEDC17191E6EC4230058C844 /* sp_3.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = sp_3.png; sourceTree = "<group>"; };
+		BFB09ABE8C4657DEB8EF3D34 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		D2D8507811055FEB9852CF35 /* FirebaseCoreExtension.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:EQHXZ8M8AV:Google LLC"; lastKnownFileType = wrapper.xcframework; path = FirebaseCoreExtension.xcframework; sourceTree = "<group>"; };
 		E02AA6C4959F545BB93CB2E2 /* FirebaseSessions.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:EQHXZ8M8AV:Google LLC"; lastKnownFileType = wrapper.xcframework; path = FirebaseSessions.xcframework; sourceTree = "<group>"; };
 		F5F3E051B0C95434BA6FD44A /* FBLPromises.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:EQHXZ8M8AV:Google LLC"; lastKnownFileType = wrapper.xcframework; path = FBLPromises.xcframework; sourceTree = "<group>"; };
@@ -580,6 +582,7 @@
 				28AE8DD41DFD1BBD002CB4A3 /* FeedbackTextFieldDelegate.m */,
 				2833B15A1DF4A0E4005F05F2 /* MainInterface.storyboard */,
 				2833B15F1DF4A0E4005F05F2 /* Info.plist */,
+				BFB09ABE8C4657DEB8EF3D34 /* PrivacyInfo.xcprivacy */,
 				2833B1781DF4AC8F005F05F2 /* stickerPacks.json */,
 				28C8E0E31DFB93C200769784 /* newPacks.json */,
 				28AE8DD71DFDA422002CB4A3 /* about.txt */,
@@ -1008,6 +1011,7 @@
 				287004C62463644700478191 /* wa_hm_7.png in Resources */,
 				28E626DA289A198D0003E0D4 /* og_2.png in Resources */,
 				2870047824622B3900478191 /* GoogleService-Info.plist in Resources */,
+				FA610024294F5E2085AC60FD /* PrivacyInfo.xcprivacy in Resources */,
 				28700503246374AE00478191 /* wa_holiday_tray_icon.png in Resources */,
 				289D495B244FCEB300448FEC /* hm_3.png in Resources */,
 				287004E42463644700478191 /* wa_hm_1.png in Resources */,
