@@ -3,10 +3,14 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 52;
+	objectVersion = 60;
 	objects = {
 
 /* Begin PBXBuildFile section */
+		0A0D847160E5512499B21FE0 /* FirebaseSessions.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = E02AA6C4959F545BB93CB2E2 /* FirebaseSessions.xcframework */; };
+		11C44391E07E56AEBDA30A2F /* GoogleAppMeasurement.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 287A2F8028937A4900199E2C /* GoogleAppMeasurement.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		2233150EEF2451C486FA05EB /* FirebaseInstallations.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 287A2F7D28937A4900199E2C /* FirebaseInstallations.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		24DB59C282BD5B5D98F0D8D5 /* FirebaseCoreExtension.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = D2D8507811055FEB9852CF35 /* FirebaseCoreExtension.xcframework */; };
 		2833B1491DF4A0E3005F05F2 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2833B1481DF4A0E3005F05F2 /* Assets.xcassets */; };
 		2833B1501DF4A0E4005F05F2 /* MessagesExtension.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 2833B14F1DF4A0E4005F05F2 /* MessagesExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		2833B1551DF4A0E4005F05F2 /* Messages.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2833B1541DF4A0E4005F05F2 /* Messages.framework */; };
@@ -163,12 +167,9 @@
 		287A2F8328937A4900199E2C /* FirebaseCore.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 287A2F7728937A4800199E2C /* FirebaseCore.xcframework */; };
 		287A2F8428937A4900199E2C /* GoogleDataTransport.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 287A2F7828937A4800199E2C /* GoogleDataTransport.xcframework */; };
 		287A2F8528937A4900199E2C /* nanopb.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 287A2F7928937A4800199E2C /* nanopb.xcframework */; };
-		287A2F8628937A4900199E2C /* FirebaseCoreDiagnostics.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 287A2F7A28937A4800199E2C /* FirebaseCoreDiagnostics.xcframework */; };
 		287A2F8728937A4900199E2C /* FirebaseCoreInternal.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 287A2F7B28937A4800199E2C /* FirebaseCoreInternal.xcframework */; };
 		287A2F8828937A4900199E2C /* FirebaseAnalytics.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 287A2F7C28937A4900199E2C /* FirebaseAnalytics.xcframework */; };
 		287A2F8928937A4900199E2C /* FirebaseInstallations.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 287A2F7D28937A4900199E2C /* FirebaseInstallations.xcframework */; };
-		287A2F8A28937A4900199E2C /* PromisesObjC.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 287A2F7E28937A4900199E2C /* PromisesObjC.xcframework */; };
-		287A2F8B28937A4900199E2C /* FirebaseAnalyticsSwift.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 287A2F7F28937A4900199E2C /* FirebaseAnalyticsSwift.xcframework */; };
 		287A2F8C28937A4900199E2C /* GoogleAppMeasurement.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 287A2F8028937A4900199E2C /* GoogleAppMeasurement.xcframework */; };
 		287A2F8D28937A4900199E2C /* GoogleAppMeasurementIdentitySupport.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 287A2F8128937A4900199E2C /* GoogleAppMeasurementIdentitySupport.xcframework */; };
 		287A2F8F28937A6300199E2C /* FirebaseCrashlytics.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 287A2F8E28937A6300199E2C /* FirebaseCrashlytics.xcframework */; };
@@ -210,6 +211,18 @@
 		28E626D9289A198D0003E0D4 /* og_4.png in Resources */ = {isa = PBXBuildFile; fileRef = 28E626D3289A198D0003E0D4 /* og_4.png */; };
 		28E626DA289A198D0003E0D4 /* og_2.png in Resources */ = {isa = PBXBuildFile; fileRef = 28E626D4289A198D0003E0D4 /* og_2.png */; };
 		28E626DB289A198D0003E0D4 /* og_6.png in Resources */ = {isa = PBXBuildFile; fileRef = 28E626D5289A198D0003E0D4 /* og_6.png */; };
+		3A69B45C21B45F14877C2BF3 /* nanopb.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 287A2F7928937A4800199E2C /* nanopb.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		6C86EA211000528691787910 /* FirebaseSessions.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = E02AA6C4959F545BB93CB2E2 /* FirebaseSessions.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		717F911F47465C2FB8ABDE13 /* FBLPromises.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = F5F3E051B0C95434BA6FD44A /* FBLPromises.xcframework */; };
+		74846369D80C54E78D567B8D /* GoogleAdsOnDeviceConversion.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 9E87B475F8DD5344B6C1CAD7 /* GoogleAdsOnDeviceConversion.xcframework */; platformFilter = ios; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		7A52FB841A10580EB4216B82 /* FirebasePerformance.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 287A2F9228937A7A00199E2C /* FirebasePerformance.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		7E3FBDDC588054BC99B9E49C /* GoogleAppMeasurementIdentitySupport.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 287A2F8128937A4900199E2C /* GoogleAppMeasurementIdentitySupport.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		88B26E43C1C75C398FD6025A /* FirebaseCoreInternal.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 287A2F7B28937A4800199E2C /* FirebaseCoreInternal.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		A140B5AC06F85750AAB2BD0F /* FirebaseSharedSwift.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 29FA83031419594F9E876247 /* FirebaseSharedSwift.xcframework */; };
+		A5ABAC0116A35A6AA0DAA13F /* GoogleDataTransport.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 287A2F7828937A4800199E2C /* GoogleDataTransport.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		A5CFD01F8B9F5916BFEDFF3B /* GoogleUtilities.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 287A2F7628937A4800199E2C /* GoogleUtilities.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		A695340F619B5B6DA0D6DE3B /* FirebaseRemoteConfigInterop.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0638E77C586C5A3B92BA077F /* FirebaseRemoteConfigInterop.xcframework */; };
+		AB6863478306577686CEFB1E /* FBLPromises.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = F5F3E051B0C95434BA6FD44A /* FBLPromises.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		AE422F7A1F0CC7540042A8F0 /* sm_1.png in Resources */ = {isa = PBXBuildFile; fileRef = AE422F771F0CC7540042A8F0 /* sm_1.png */; };
 		AE422F7B1F0CC7540042A8F0 /* sm_2.png in Resources */ = {isa = PBXBuildFile; fileRef = AE422F781F0CC7540042A8F0 /* sm_2.png */; };
 		AE4915751E9A2B7F00BDEE5E /* ea_1.png in Resources */ = {isa = PBXBuildFile; fileRef = AE4915721E9A2B7F00BDEE5E /* ea_1.png */; };
@@ -224,6 +237,15 @@
 		AEB9ADE21E4AEA310094EC46 /* vd_3.png in Resources */ = {isa = PBXBuildFile; fileRef = AEB9ADDF1E4AEA310094EC46 /* vd_3.png */; };
 		AEDC17181E6EC41E0058C844 /* sp_2.png in Resources */ = {isa = PBXBuildFile; fileRef = AEDC17171E6EC41E0058C844 /* sp_2.png */; };
 		AEDC171A1E6EC4230058C844 /* sp_3.png in Resources */ = {isa = PBXBuildFile; fileRef = AEDC17191E6EC4230058C844 /* sp_3.png */; };
+		B0C6FCC0162E594E8BEBF431 /* FirebaseCoreExtension.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = D2D8507811055FEB9852CF35 /* FirebaseCoreExtension.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		B5FBC57DA2F55E139FD8ECE9 /* GoogleAdsOnDeviceConversion.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9E87B475F8DD5344B6C1CAD7 /* GoogleAdsOnDeviceConversion.xcframework */; platformFilter = ios; };
+		BBF9303B945D5581840A71AB /* FirebaseCrashlytics.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 287A2F8E28937A6300199E2C /* FirebaseCrashlytics.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		C0DEA1AFA602557D944DD3B9 /* FirebaseRemoteConfig.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 287A2F9028937A7A00199E2C /* FirebaseRemoteConfig.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		C1E89FC4891E5F408836E1FD /* FirebaseABTesting.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 287A2F9128937A7A00199E2C /* FirebaseABTesting.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		DA785ABBAEA05F39B1186B81 /* FirebaseSharedSwift.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 29FA83031419594F9E876247 /* FirebaseSharedSwift.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		DDC37FB6EDBB5F1796BF48D6 /* FirebaseRemoteConfigInterop.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 0638E77C586C5A3B92BA077F /* FirebaseRemoteConfigInterop.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		E29826638BD5516EB38ECE3A /* FirebaseAnalytics.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 287A2F7C28937A4900199E2C /* FirebaseAnalytics.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		E79C21F2A6FE53DEBBA5EED1 /* FirebaseCore.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 287A2F7728937A4800199E2C /* FirebaseCore.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -248,9 +270,39 @@
 			name = "Embed App Extensions";
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		6EFBD852691A5353AE4122F4 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				AB6863478306577686CEFB1E /* FBLPromises.xcframework in Embed Frameworks */,
+				C1E89FC4891E5F408836E1FD /* FirebaseABTesting.xcframework in Embed Frameworks */,
+				E29826638BD5516EB38ECE3A /* FirebaseAnalytics.xcframework in Embed Frameworks */,
+				E79C21F2A6FE53DEBBA5EED1 /* FirebaseCore.xcframework in Embed Frameworks */,
+				B0C6FCC0162E594E8BEBF431 /* FirebaseCoreExtension.xcframework in Embed Frameworks */,
+				88B26E43C1C75C398FD6025A /* FirebaseCoreInternal.xcframework in Embed Frameworks */,
+				BBF9303B945D5581840A71AB /* FirebaseCrashlytics.xcframework in Embed Frameworks */,
+				2233150EEF2451C486FA05EB /* FirebaseInstallations.xcframework in Embed Frameworks */,
+				7A52FB841A10580EB4216B82 /* FirebasePerformance.xcframework in Embed Frameworks */,
+				C0DEA1AFA602557D944DD3B9 /* FirebaseRemoteConfig.xcframework in Embed Frameworks */,
+				DDC37FB6EDBB5F1796BF48D6 /* FirebaseRemoteConfigInterop.xcframework in Embed Frameworks */,
+				6C86EA211000528691787910 /* FirebaseSessions.xcframework in Embed Frameworks */,
+				DA785ABBAEA05F39B1186B81 /* FirebaseSharedSwift.xcframework in Embed Frameworks */,
+				74846369D80C54E78D567B8D /* GoogleAdsOnDeviceConversion.xcframework in Embed Frameworks */,
+				11C44391E07E56AEBDA30A2F /* GoogleAppMeasurement.xcframework in Embed Frameworks */,
+				7E3FBDDC588054BC99B9E49C /* GoogleAppMeasurementIdentitySupport.xcframework in Embed Frameworks */,
+				A5ABAC0116A35A6AA0DAA13F /* GoogleDataTransport.xcframework in Embed Frameworks */,
+				A5CFD01F8B9F5916BFEDFF3B /* GoogleUtilities.xcframework in Embed Frameworks */,
+				3A69B45C21B45F14877C2BF3 /* nanopb.xcframework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		0638E77C586C5A3B92BA077F /* FirebaseRemoteConfigInterop.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:EQHXZ8M8AV:Google LLC"; lastKnownFileType = wrapper.xcframework; path = FirebaseRemoteConfigInterop.xcframework; sourceTree = "<group>"; };
 		282E72C9256C7DB9006E5FF3 /* MessagesExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = MessagesExtension.entitlements; sourceTree = "<group>"; };
 		2833B1451DF4A0E3005F05F2 /* Fluffcorn.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Fluffcorn.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		2833B1481DF4A0E3005F05F2 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
@@ -364,23 +416,20 @@
 		2870053B246495A500478191 /* sm_3.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = sm_3.png; sourceTree = "<group>"; };
 		2870053E246495BD00478191 /* wa_sm_3.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = wa_sm_3.png; sourceTree = "<group>"; };
 		28700541246495C400478191 /* wa_original_tray_icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = wa_original_tray_icon.png; sourceTree = "<group>"; };
-		287A2F752893799B00199E2C /* Firebase.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = Firebase.h; path = ../../Downloads/Firebase/Firebase.h; sourceTree = "<group>"; };
-		287A2F7628937A4800199E2C /* GoogleUtilities.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = GoogleUtilities.xcframework; sourceTree = "<group>"; };
-		287A2F7728937A4800199E2C /* FirebaseCore.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = FirebaseCore.xcframework; sourceTree = "<group>"; };
-		287A2F7828937A4800199E2C /* GoogleDataTransport.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = GoogleDataTransport.xcframework; sourceTree = "<group>"; };
-		287A2F7928937A4800199E2C /* nanopb.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = nanopb.xcframework; sourceTree = "<group>"; };
-		287A2F7A28937A4800199E2C /* FirebaseCoreDiagnostics.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = FirebaseCoreDiagnostics.xcframework; sourceTree = "<group>"; };
-		287A2F7B28937A4800199E2C /* FirebaseCoreInternal.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = FirebaseCoreInternal.xcframework; sourceTree = "<group>"; };
-		287A2F7C28937A4900199E2C /* FirebaseAnalytics.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = FirebaseAnalytics.xcframework; sourceTree = "<group>"; };
-		287A2F7D28937A4900199E2C /* FirebaseInstallations.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = FirebaseInstallations.xcframework; sourceTree = "<group>"; };
-		287A2F7E28937A4900199E2C /* PromisesObjC.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = PromisesObjC.xcframework; sourceTree = "<group>"; };
-		287A2F7F28937A4900199E2C /* FirebaseAnalyticsSwift.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = FirebaseAnalyticsSwift.xcframework; sourceTree = "<group>"; };
-		287A2F8028937A4900199E2C /* GoogleAppMeasurement.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = GoogleAppMeasurement.xcframework; sourceTree = "<group>"; };
-		287A2F8128937A4900199E2C /* GoogleAppMeasurementIdentitySupport.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = GoogleAppMeasurementIdentitySupport.xcframework; sourceTree = "<group>"; };
-		287A2F8E28937A6300199E2C /* FirebaseCrashlytics.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = FirebaseCrashlytics.xcframework; sourceTree = "<group>"; };
-		287A2F9028937A7A00199E2C /* FirebaseRemoteConfig.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = FirebaseRemoteConfig.xcframework; sourceTree = "<group>"; };
-		287A2F9128937A7A00199E2C /* FirebaseABTesting.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = FirebaseABTesting.xcframework; sourceTree = "<group>"; };
-		287A2F9228937A7A00199E2C /* FirebasePerformance.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = FirebasePerformance.xcframework; sourceTree = "<group>"; };
+		287A2F752893799B00199E2C /* Firebase.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Firebase.h; sourceTree = "<group>"; };
+		287A2F7628937A4800199E2C /* GoogleUtilities.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:EQHXZ8M8AV:Google LLC"; lastKnownFileType = wrapper.xcframework; path = GoogleUtilities.xcframework; sourceTree = "<group>"; };
+		287A2F7728937A4800199E2C /* FirebaseCore.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:EQHXZ8M8AV:Google LLC"; lastKnownFileType = wrapper.xcframework; path = FirebaseCore.xcframework; sourceTree = "<group>"; };
+		287A2F7828937A4800199E2C /* GoogleDataTransport.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:EQHXZ8M8AV:Google LLC"; lastKnownFileType = wrapper.xcframework; path = GoogleDataTransport.xcframework; sourceTree = "<group>"; };
+		287A2F7928937A4800199E2C /* nanopb.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:EQHXZ8M8AV:Google LLC"; lastKnownFileType = wrapper.xcframework; path = nanopb.xcframework; sourceTree = "<group>"; };
+		287A2F7B28937A4800199E2C /* FirebaseCoreInternal.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:EQHXZ8M8AV:Google LLC"; lastKnownFileType = wrapper.xcframework; path = FirebaseCoreInternal.xcframework; sourceTree = "<group>"; };
+		287A2F7C28937A4900199E2C /* FirebaseAnalytics.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:EQHXZ8M8AV:Google LLC"; lastKnownFileType = wrapper.xcframework; path = FirebaseAnalytics.xcframework; sourceTree = "<group>"; };
+		287A2F7D28937A4900199E2C /* FirebaseInstallations.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:EQHXZ8M8AV:Google LLC"; lastKnownFileType = wrapper.xcframework; path = FirebaseInstallations.xcframework; sourceTree = "<group>"; };
+		287A2F8028937A4900199E2C /* GoogleAppMeasurement.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:EQHXZ8M8AV:Google LLC"; lastKnownFileType = wrapper.xcframework; path = GoogleAppMeasurement.xcframework; sourceTree = "<group>"; };
+		287A2F8128937A4900199E2C /* GoogleAppMeasurementIdentitySupport.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:EQHXZ8M8AV:Google LLC"; lastKnownFileType = wrapper.xcframework; path = GoogleAppMeasurementIdentitySupport.xcframework; sourceTree = "<group>"; };
+		287A2F8E28937A6300199E2C /* FirebaseCrashlytics.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:EQHXZ8M8AV:Google LLC"; lastKnownFileType = wrapper.xcframework; path = FirebaseCrashlytics.xcframework; sourceTree = "<group>"; };
+		287A2F9028937A7A00199E2C /* FirebaseRemoteConfig.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:EQHXZ8M8AV:Google LLC"; lastKnownFileType = wrapper.xcframework; path = FirebaseRemoteConfig.xcframework; sourceTree = "<group>"; };
+		287A2F9128937A7A00199E2C /* FirebaseABTesting.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:EQHXZ8M8AV:Google LLC"; lastKnownFileType = wrapper.xcframework; path = FirebaseABTesting.xcframework; sourceTree = "<group>"; };
+		287A2F9228937A7A00199E2C /* FirebasePerformance.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:EQHXZ8M8AV:Google LLC"; lastKnownFileType = wrapper.xcframework; path = FirebasePerformance.xcframework; sourceTree = "<group>"; };
 		287A2F9628937AB900199E2C /* module.modulemap */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.module-map"; path = module.modulemap; sourceTree = "<group>"; };
 		289208F623288C25005AC554 /* Colors.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Colors.xcassets; sourceTree = "<group>"; };
 		289D494F244FCEB200448FEC /* hm_5.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = hm_5.png; sourceTree = "<group>"; };
@@ -412,6 +461,8 @@
 		28E626D5289A198D0003E0D4 /* og_6.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = og_6.png; sourceTree = "<group>"; };
 		28F115CF1E088BED00C62F8E /* Settings.bundle */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.plug-in"; path = Settings.bundle; sourceTree = "<group>"; };
 		28F618671DF7C1160052E4A2 /* Constants.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Constants.h; sourceTree = "<group>"; };
+		29FA83031419594F9E876247 /* FirebaseSharedSwift.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:EQHXZ8M8AV:Google LLC"; lastKnownFileType = wrapper.xcframework; path = FirebaseSharedSwift.xcframework; sourceTree = "<group>"; };
+		9E87B475F8DD5344B6C1CAD7 /* GoogleAdsOnDeviceConversion.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:EQHXZ8M8AV:Google LLC"; lastKnownFileType = wrapper.xcframework; path = GoogleAdsOnDeviceConversion.xcframework; sourceTree = "<group>"; };
 		AE422F771F0CC7540042A8F0 /* sm_1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = sm_1.png; sourceTree = "<group>"; };
 		AE422F781F0CC7540042A8F0 /* sm_2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = sm_2.png; sourceTree = "<group>"; };
 		AE4915721E9A2B7F00BDEE5E /* ea_1.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ea_1.png; sourceTree = "<group>"; };
@@ -426,6 +477,9 @@
 		AEB9ADDF1E4AEA310094EC46 /* vd_3.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = vd_3.png; sourceTree = "<group>"; };
 		AEDC17171E6EC41E0058C844 /* sp_2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = sp_2.png; sourceTree = "<group>"; };
 		AEDC17191E6EC4230058C844 /* sp_3.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = sp_3.png; sourceTree = "<group>"; };
+		D2D8507811055FEB9852CF35 /* FirebaseCoreExtension.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:EQHXZ8M8AV:Google LLC"; lastKnownFileType = wrapper.xcframework; path = FirebaseCoreExtension.xcframework; sourceTree = "<group>"; };
+		E02AA6C4959F545BB93CB2E2 /* FirebaseSessions.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:EQHXZ8M8AV:Google LLC"; lastKnownFileType = wrapper.xcframework; path = FirebaseSessions.xcframework; sourceTree = "<group>"; };
+		F5F3E051B0C95434BA6FD44A /* FBLPromises.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:EQHXZ8M8AV:Google LLC"; lastKnownFileType = wrapper.xcframework; path = FBLPromises.xcframework; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -439,7 +493,6 @@
 				287A2F8C28937A4900199E2C /* GoogleAppMeasurement.xcframework in Frameworks */,
 				287A2F9428937A7A00199E2C /* FirebaseABTesting.xcframework in Frameworks */,
 				287A2F9328937A7A00199E2C /* FirebaseRemoteConfig.xcframework in Frameworks */,
-				287A2F8B28937A4900199E2C /* FirebaseAnalyticsSwift.xcframework in Frameworks */,
 				287A2F8528937A4900199E2C /* nanopb.xcframework in Frameworks */,
 				287A2F8728937A4900199E2C /* FirebaseCoreInternal.xcframework in Frameworks */,
 				287A2F8828937A4900199E2C /* FirebaseAnalytics.xcframework in Frameworks */,
@@ -447,10 +500,14 @@
 				287A2F8D28937A4900199E2C /* GoogleAppMeasurementIdentitySupport.xcframework in Frameworks */,
 				2870047424621FCC00478191 /* WebP.framework in Frameworks */,
 				287A2F8F28937A6300199E2C /* FirebaseCrashlytics.xcframework in Frameworks */,
-				287A2F8628937A4900199E2C /* FirebaseCoreDiagnostics.xcframework in Frameworks */,
 				287A2F8228937A4900199E2C /* GoogleUtilities.xcframework in Frameworks */,
-				287A2F8A28937A4900199E2C /* PromisesObjC.xcframework in Frameworks */,
 				287A2F9528937A7A00199E2C /* FirebasePerformance.xcframework in Frameworks */,
+				717F911F47465C2FB8ABDE13 /* FBLPromises.xcframework in Frameworks */,
+				24DB59C282BD5B5D98F0D8D5 /* FirebaseCoreExtension.xcframework in Frameworks */,
+				A695340F619B5B6DA0D6DE3B /* FirebaseRemoteConfigInterop.xcframework in Frameworks */,
+				0A0D847160E5512499B21FE0 /* FirebaseSessions.xcframework in Frameworks */,
+				A140B5AC06F85750AAB2BD0F /* FirebaseSharedSwift.xcframework in Frameworks */,
+				B5FBC57DA2F55E139FD8ECE9 /* GoogleAdsOnDeviceConversion.xcframework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -731,9 +788,7 @@
 			isa = PBXGroup;
 			children = (
 				287A2F7C28937A4900199E2C /* FirebaseAnalytics.xcframework */,
-				287A2F7F28937A4900199E2C /* FirebaseAnalyticsSwift.xcframework */,
 				287A2F7728937A4800199E2C /* FirebaseCore.xcframework */,
-				287A2F7A28937A4800199E2C /* FirebaseCoreDiagnostics.xcframework */,
 				287A2F7B28937A4800199E2C /* FirebaseCoreInternal.xcframework */,
 				287A2F7D28937A4900199E2C /* FirebaseInstallations.xcframework */,
 				287A2F8028937A4900199E2C /* GoogleAppMeasurement.xcframework */,
@@ -741,11 +796,16 @@
 				287A2F7828937A4800199E2C /* GoogleDataTransport.xcframework */,
 				287A2F7628937A4800199E2C /* GoogleUtilities.xcframework */,
 				287A2F7928937A4800199E2C /* nanopb.xcframework */,
-				287A2F7E28937A4900199E2C /* PromisesObjC.xcframework */,
 				287A2F8E28937A6300199E2C /* FirebaseCrashlytics.xcframework */,
 				287A2F9128937A7A00199E2C /* FirebaseABTesting.xcframework */,
 				287A2F9228937A7A00199E2C /* FirebasePerformance.xcframework */,
 				287A2F9028937A7A00199E2C /* FirebaseRemoteConfig.xcframework */,
+				F5F3E051B0C95434BA6FD44A /* FBLPromises.xcframework */,
+				D2D8507811055FEB9852CF35 /* FirebaseCoreExtension.xcframework */,
+				0638E77C586C5A3B92BA077F /* FirebaseRemoteConfigInterop.xcframework */,
+				E02AA6C4959F545BB93CB2E2 /* FirebaseSessions.xcframework */,
+				29FA83031419594F9E876247 /* FirebaseSharedSwift.xcframework */,
+				9E87B475F8DD5344B6C1CAD7 /* GoogleAdsOnDeviceConversion.xcframework */,
 				287A2F9628937AB900199E2C /* module.modulemap */,
 			);
 			name = "Firebase frameworks";
@@ -791,6 +851,7 @@
 			buildPhases = (
 				2833B1431DF4A0E3005F05F2 /* Resources */,
 				2833B1651DF4A0E4005F05F2 /* Embed App Extensions */,
+				6EFBD852691A5353AE4122F4 /* Embed Frameworks */,
 			);
 			buildRules = (
 			);
@@ -1167,7 +1228,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MTL_ENABLE_DEBUG_INFO = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
@@ -1220,7 +1281,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				SDKROOT = iphoneos;
 				SWIFT_COMPILATION_MODE = wholemodule;
@@ -1244,8 +1305,8 @@
 					"$(PROJECT_DIR)/WAStickers\\ frameworks",
 				);
 				INFOPLIST_FILE = MessagesExtension/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
-				"IPHONEOS_DEPLOYMENT_TARGET[sdk=macosx*]" = 13.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				"IPHONEOS_DEPLOYMENT_TARGET[sdk=macosx*]" = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -1259,6 +1320,7 @@
 				OTHER_LDFLAGS = (
 					"$(OTHER_LDFLAGS)",
 					"-ObjC",
+					"-lc++",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.ansonliu.llamacorn.StickerPackExtension;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -1287,8 +1349,8 @@
 					"$(PROJECT_DIR)/WAStickers\\ frameworks",
 				);
 				INFOPLIST_FILE = MessagesExtension/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
-				"IPHONEOS_DEPLOYMENT_TARGET[sdk=macosx*]" = 13.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				"IPHONEOS_DEPLOYMENT_TARGET[sdk=macosx*]" = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -1302,6 +1364,7 @@
 				OTHER_LDFLAGS = (
 					"$(OTHER_LDFLAGS)",
 					"-ObjC",
+					"-lc++",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.ansonliu.llamacorn.StickerPackExtension;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -1323,7 +1386,7 @@
 				CURRENT_PROJECT_VERSION = 30;
 				DEVELOPMENT_TEAM = 3E2UWZ76C2;
 				INFOPLIST_FILE = Fluffcorn/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -1348,7 +1411,7 @@
 				CURRENT_PROJECT_VERSION = 30;
 				DEVELOPMENT_TEAM = 3E2UWZ76C2;
 				INFOPLIST_FILE = Fluffcorn/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
