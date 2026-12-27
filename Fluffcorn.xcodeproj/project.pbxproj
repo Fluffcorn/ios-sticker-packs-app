@@ -855,6 +855,7 @@
 				2833B1431DF4A0E3005F05F2 /* Resources */,
 				2833B1651DF4A0E4005F05F2 /* Embed App Extensions */,
 				6EFBD852691A5353AE4122F4 /* Embed Frameworks */,
+				300FA7923CCB52C48F48D603 /* Make dSYMs for Embedded Frameworks */,
 			);
 			buildRules = (
 			);
@@ -1125,6 +1126,24 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		300FA7923CCB52C48F48D603 /* Make dSYMs for Embedded Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 8;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Make dSYMs for Embedded Frameworks";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 1;
+			shellPath = /bin/sh;
+			shellScript = "# Xcode embeds the static Firebase and Google frameworks as empty stubs but makes no dSYMs for them,\n# which causes \"Upload Symbols Failed\" warnings when validating an archive. Make a dSYM for each stub.\n[ \"$DEBUG_INFORMATION_FORMAT\" = \"dwarf-with-dsym\" ] || exit 0\nfor framework in \"$TARGET_BUILD_DIR/$FRAMEWORKS_FOLDER_PATH\"/*.framework; do\n  name=$(basename \"$framework\" .framework)\n  # dsymutil always warns that the stub has no debug symbols, so hide its output and check the result.\n  if ! xcrun dsymutil \"$framework/$name\" -o \"$DWARF_DSYM_FOLDER_PATH/$name.framework.dSYM\" >/dev/null 2>&1; then\n    echo \"warning: could not make a dSYM for $name.framework\"\n  fi\ndone\n";
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		2833B14B1DF4A0E4005F05F2 /* Sources */ = {
